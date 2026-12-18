@@ -50,10 +50,10 @@ Git · GitHub · VS Code · Visual Studio · .NET · SFML · GitHub Pages
   
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/garden-mobile-dark.svg?v=277d9d3b2ab3" />
-    <source media="(max-width: 600px)" srcset="./assets/garden-mobile-light.svg?v=8696166327d3" />
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/garden-year-dark.svg?v=36769d0e8119" />
-    <img src="./assets/garden-year-light.svg?v=be1987913769" width="100%" alt="Miso's contribution garden for the current year" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/garden-mobile-dark.svg?v=059c72449e95" />
+    <source media="(max-width: 600px)" srcset="./assets/garden-mobile-light.svg?v=45cf1b7b75e3" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/garden-year-dark.svg?v=7230c927349d" />
+    <img src="./assets/garden-year-light.svg?v=5ba1534ed2e5" width="100%" alt="Miso's contribution garden for the current year" />
   </picture>
 </p>
 
